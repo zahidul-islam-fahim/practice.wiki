@@ -1,5 +1,5 @@
 <h1> Introduction</h1>
-<p>With the increase in the number of readers, better management of libraries system is required. The Library management system focuses on improving the management of libraries in a city or town.</p>
+<p>With the increase in the number of readers, better management of library system is required. The Library management system focuses on improving the management of libraries in a city or town. “What if an user can check whether in the library a book is available or not without even going there?” or “user can issue a book from his/her home!”. The Integrated Library Management system provides the user the ease of issuing book from a library within their town through web platform.</p>
 <h1>1.1 Purpose</h1>
 <p>The purpose of this project is to maintain the details of books and library members. But the main purpose of this project is to maintain an easy circulation system between clients and admin, to issue or search or borrow books from the library and maintain details about the user such as address, phone number. Moreover, the user can check all these features from their home.</p>
 <h1>1.2 Intended Audience</h1>
@@ -28,7 +28,9 @@
 <h1>1.5 Risk Definitions</h1>
 <p>There is no market risk. But there can be a risk of finding all kinds of books such as a university student needs different kinds of books, so, a lot of books should be stored in the database and for that database should be in huge size. A huge database can slow down processing. This point should be in mind while developing the system.</p>
 <h1>Overall description</h1>
-<p></p>
+<p>Product perspective: The implementation of Library Management starts with entering and updating master records like book details, library information. The proposed Library Management System will take care of the current book detail at any point in time</p>
+<p>Product function: The main purpose of this project is to reduce the manual work. This software is capable of managing book issues.</p>
+<p>This system will provide search functionality to facilitate the search for resources. This search will be based on various categories. Book name or author name.</p>
 <h1>2.1 User Classes and Characteristics</h1>
 <p>User module: In the user module, the user will check the availability of books.</p>
 <p>Administration module: The following are the submodule in the administration module.</p>
