@@ -12,7 +12,7 @@
 <li>Library Organizers</li>
 </ul>
 <h1>1.4 Product Scope</h1>
-<p>Project title: University Library Management System</p>
+<p>Project title: Library Management System</p>
 <p>Prepared by: Students of North South University, Dhaka, Bangladesh</p>
 <p>Project justification: This project is basically updating the manual library system into an web based application so that the users can know the details of their account, availability of books, etc.</p>
 <p>Product Characteristics and Requirements: 
@@ -26,7 +26,7 @@
 <p>Product-related deliverables: Research reports, design documents, software code, hardware, test plan, project benefit measurement plan, etc.</p>
 <p>Project Success Criteria: Our main goal is to complete this project within the allotted deadline and also within the budget allotted. It is necessary to develop a method for capturing the benefits while the library management system is being developed, tested, and after it is rolled out. If the project takes a little longer to complete or costs a little more than planned, the firm will still view it as a success if it has a good payback and helps promote the firm’s image as an excellent management organization</p>
 <h1>1.5 Risk Definitions</h1>
-<p>There is no market risk because this is a university library management system. But there can be a risk of finding all kinds of books such as a university student needs different kinds of books, so, a lot of books should be stored in the database and for that database should be in huge size. A huge database can slow down processing. This point should be in mind while developing the system.</p>
+<p>There is no market risk. But there can be a risk of finding all kinds of books such as a university student needs different kinds of books, so, a lot of books should be stored in the database and for that database should be in huge size. A huge database can slow down processing. This point should be in mind while developing the system.</p>
 <h1>Overall description</h1>
 <p></p>
 <h1>2.1 User Classes and Characteristics</h1>
@@ -75,6 +75,69 @@ As there is no computerized system to add each recording paper will be needed wh
 <p>It is assumed that the optimum internet connectivity speed will be more than 512 Kbps. If the bandwidth is less than this then the transaction completion will take more time to processed and be complete. The product is designed for both the Users and Library Admin. It will be a helpful product in a very effective way as it will reduce the tiresome workload from both users and library admin.</p>
 <h1>Requirements</h1>
 <h1>3.1 Functional Requirements</h1>
+<ol>
+<li>Sign in: User can create an account in the Library Management System.
+<p>Confirmation/Acceptance:
+<ul>
+<li>Users need to give a username and password</li>
+<li>Users also need to confirm the password</li>
+</ul>
+</p>
+</li>
+<li>Log in: User can Access the system to borrow/add books from the system.
+<p>Confirmation/Acceptance:
+<ul>
+<li>Users need to input username and password</li>
+</ul>
+</p>
+</li>
+<li>Search book: User can find books easily.
+<p>Confirmation/Acceptance:
+<ul>
+<li>User can search in multiple ways</li>
+<li>The book list will appear with the book information and also availability</li>
+</ul>
+</p>
+</li>
+<li>Add book: Admin can add more books so that it can be useful for others.
+<p>Confirmation/Acceptance:
+<ul>
+<li>Admin can edit book information with existing book id</li>
+<li>Admin can add books with the book information</li>
+<li>The book information will contain book id, title, author name, category name, book price.</li>
+</ul>
+</p>
+</li>
+<li>Book list: User can check whether the book is available or not.
+<p>Confirmation/Acceptance:
+<ul>
+<li>Book list function will show all the books with information on a list</li>
+</ul>
+</p>
+</li>
+<li>Remove book: Admin can remove books from list.
+<p>Confirmation/Acceptance:
+<ul>
+<li>Remove book option will be very simple. Admin just need to press the 'Delete' button.</li>
+</ul>
+</p>
+</li>
+<li>Menu bar: Both user and admin can use menu bar from where they can access to their respective functions.
+<p>Confirmation/Acceptance:
+<ul>
+<li>Manu Bar option will help to maintain the system easily</li>
+<li>Manu bar has all the functions in one place</li>
+</ul>
+</p>
+</li>
+<li>Log out: Both user and admin can secure their respective accounts.
+<p>Confirmation/Acceptance:
+<ul>
+<li>User and admin can logout just pressing the log out button</li>
+</ul>
+</p>
+</li>
+</ol>
 <h1>3.2 Non Functional Requirements</h1>
 <ul>
 <li>Availability Requirement: The system is available 100% for the user and is used 24 hours a day and 365days a year.</li>
