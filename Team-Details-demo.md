@@ -1,0 +1,12 @@
+<table>
+<tr>
+<th>Name</th>
+<th>ID</th>
+<th>Email</th>
+</tr>
+<tr>
+<td>Fahim</td>
+<td>1234</td>
+<td>fahim@gmail.com</td>
+</tr>
+</table>
