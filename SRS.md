@@ -78,66 +78,59 @@ As there is no computerized system to add each recording paper will be needed wh
 <h1>Requirements</h1>
 <h1>3.1 Functional Requirements</h1>
 <ol>
-<li>Sign in: User can create an account in the Library Management System.
-<p>Confirmation/Acceptance:
+<li>Sign in: <br/> As a User<br/>I want to sign into a Library Management System<br/>So that, I can create an account in the Library Management System.<br/>
+Confirmation/Acceptance:
 <ul>
-<li>Users need to give a username and password</li>
-<li>Users also need to confirm the password</li>
+<li>User need to give a username and password</li>
+<li>User also need to confirm the password</li><br/>
 </ul>
-</p>
 </li>
-<li>Log in: User can Access the system to borrow/add books from the system.
-<p>Confirmation/Acceptance:
+<li>Log in: <br/> As a User<br/>I want to sign into a Library Management System<br/>So that, I can access into the system to add books from the system.<br/>
+Confirmation/Acceptance:
 <ul>
-<li>Users need to input username and password</li>
+<li>User need to input username and password</li>
+<li>If the username and password do not match properly, user will not be able to log in.</li><br/>
 </ul>
-</p>
 </li>
-<li>Search book: User can find books easily.
-<p>Confirmation/Acceptance:
+<li>Search book: <br/> As a User<br/>I want to search books<br/>So that, I can find those easily.<br/>
+Confirmation/Acceptance:
 <ul>
 <li>User can search in multiple ways</li>
-<li>The book list will appear with the book information and also availability</li>
+<li>The book list will appear with the book information and also availability</li><br/>
 </ul>
-</p>
 </li>
-<li>Add book: Admin can add more books so that it can be useful for others.
-<p>Confirmation/Acceptance:
+<li>Add book: <br/> As a User<br/>I want to add books.<br/>So that,  I can store the library with more books that can be useful for others.<br/>
+Confirmation/Acceptance:
 <ul>
-<li>Admin can edit book information with existing book id</li>
-<li>Admin can add books with the book information</li>
-<li>The book information will contain book id, title, author name, category name, book price.</li>
+<li>User can edit book information with existing book id</li>
+<li>Usercan add books with the book information</li>
+<li>The book information will contain book id, title, author name, category name, book price.</li><br/>
 </ul>
-</p>
 </li>
-<li>Book list: User can check whether the book is available or not.
-<p>Confirmation/Acceptance:
+<li>Book list: <br/> As a User<br/>I want to check the book list to check the availability.<br/>So that, I can know whether I can add books or not.<br/>
+Confirmation/Acceptance:
 <ul>
-<li>Book list function will show all the books with information on a list</li>
+<li>Book list function will show all the books with information on a list</li><br/>
 </ul>
-</p>
 </li>
-<li>Remove book: Admin can remove books from list.
-<p>Confirmation/Acceptance:
+<li>Remove book: <br/> As a User<br/>I want to remove books.<br/>So that, I can exchange those with newer editions.<br/>
+Confirmation/Acceptance:
 <ul>
-<li>Remove book option will be very simple. Admin just need to press the 'Delete' button.</li>
+<li>Remove book option will be very simple. User just need to press the 'Delete' button.</li><br/>
 </ul>
-</p>
 </li>
-<li>Menu bar: Both user and admin can use menu bar from where they can access to their respective functions.
-<p>Confirmation/Acceptance:
+<li>Menu bar: <br/> As a User<br/>I want a menu bar.<br/>So that, I can access to respective functions.<br/>
+Confirmation/Acceptance:
 <ul>
 <li>Manu Bar option will help to maintain the system easily</li>
-<li>Manu bar has all the functions in one place</li>
+<li>Manu bar has all the functions in one place</li><br/>
 </ul>
-</p>
 </li>
-<li>Log out: Both user and admin can secure their respective accounts.
-<p>Confirmation/Acceptance:
+<li>Log out: <br/> As a User<br/>I want to log out.<br/>So that, I can secure my account.<br/>
+Confirmation/Acceptance:
 <ul>
-<li>User and admin can logout just pressing the log out button</li>
+<li>User logout just pressing the log out button</li><br/>
 </ul>
-</p>
 </li>
 </ol>
 <h1>3.2 Non Functional Requirements</h1>
